@@ -1,0 +1,13 @@
+# Configuration template only. Supply the dataset separately and change path.
+path: /absolute/path/to/bottle_cap_sdp.v7i.yolov11
+train: train/images
+val: valid/images
+test: test/images
+nc: 6
+names:
+  - damaged_cap
+  - good_cap
+  - misplaced_cap
+  - no_cap
+  - open_cap
+  - wet_cap

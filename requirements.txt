@@ -1,0 +1,5 @@
+# All submitted training, inference, export and model-free test dependencies.
+# For cap/fill only, install pipeline/requirements.txt instead.
+# For label inference only, install template_roi_pipeline/requirements.txt instead.
+-r pipeline/requirements.txt
+-r himalaya_label_detection/requirements.txt
